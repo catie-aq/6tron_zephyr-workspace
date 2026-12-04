@@ -1,4 +1,4 @@
-# Copyright (c) 2026 CATIE
+# Copyright (c) 2023 - 2026 CATIE
 # SPDX-License-Identifier: Apache-2.0
 
 manifest:
@@ -44,3 +44,13 @@ manifest:
       revision: v4.5.0+202611
       path: 6tron/6tron_manifest
       import: true
+    - name: simcom_heracles224g
+      remote: catie-6tron
+      repo-path: zephyr_simcom-heracles224g
+      revision: 3964f21103d0444cda6ec6a9607ca54504eaaf8e
+      path: 6tron/drivers/simcom_heracles224g
+    - name: zest_radio_heracles224g
+      remote: catie-6tron
+      repo-path: zephyr_zest-radio-heracles224g
+      revision: 7a7240a968fdebad3a5ecade491342fe1022aceb
+      path: 6tron/shields/zest_radio_heracles224g
